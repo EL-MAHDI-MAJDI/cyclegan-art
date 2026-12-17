@@ -169,7 +169,7 @@ cyclegan-art/
 Testé sous Windows 10/11 avec Python 3.10 et une GPU NVIDIA.
 
 ```powershell
-git clone https://github.com/VOTRE_COMPTE/cyclegan-art.git
+git clone https://github.com/EL-MAHDI-MAJDI/cyclegan-art
 cd cyclegan-art
 
 python -m venv .venv
