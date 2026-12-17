@@ -1,4 +1,4 @@
-# De la photo à la peinture : CycleGAN from scratch
+﻿# De la photo à la peinture : CycleGAN from scratch
 
 ![Python](https://img.shields.io/badge/python-3.10-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.5-ee4c2c) ![Gradio](https://img.shields.io/badge/demo-Gradio-orange)
 
@@ -255,7 +255,7 @@ Les générateurs entraînés (≈ 45 Mo par style) sont publiés dans les [Rele
 Pour les récupérer et les placer dans `checkpoints/<style>/G_B2A_latest.pth` :
 
 ```powershell
-python scripts/download_weights.py --repo VOTRE_COMPTE/cyclegan-art
+python scripts/download_weights.py --repo EL-MAHDI-MAJDI/cyclegan-art
 ```
 
 L'inférence (`src.infer`, `src.test`, `src.compare`) et la démo fonctionnent ensuite sans réentraîner.
