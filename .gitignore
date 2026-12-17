@@ -1,0 +1,21 @@
+# Environnement
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Donnees (telechargees avec data/download.py)
+data/*/
+data/*.zip
+
+# Poids et sorties lourdes
+checkpoints/**/*.pth
+release/
+outputs/logs/
+outputs/samples/
+outputs/results/*/images/

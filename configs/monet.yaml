@@ -1,0 +1,43 @@
+# Config CycleGAN : monet
+style: monet
+dataroot: data/monet2photo
+
+# Domaines : A = peintures (monet), B = photos
+# Generateurs : G_A2B (peinture -> photo), G_B2A (photo -> peinture)
+
+# Images
+load_size: 286
+crop_size: 256
+
+# Entrainement
+n_epochs: 100            # epochs a lr constant
+n_epochs_decay: 100      # epochs de decroissance lineaire du lr
+batch_size: 1
+epoch_size: 1072
+lr: 0.0002
+beta1: 0.5
+pool_size: 50
+
+# Losses
+lambda_cycle: 10.0
+lambda_identity: 5.0     # = 0.5 * lambda_cycle dans le papier
+gan_mode: lsgan
+
+# Architecture
+ngf: 64
+ndf: 64
+n_res_blocks: 9
+norm: instance
+
+# Materiel (RTX 3060 6 Go, Windows : num_workers bas)
+device: cuda
+num_workers: 4
+use_amp: true            # mixed precision, economise de la VRAM
+
+# Sauvegardes
+checkpoint_dir: checkpoints/monet
+sample_dir: outputs/samples/monet
+log_dir: outputs/logs/monet
+save_every: 5
+sample_every: 200        # iterations
+seed: 42

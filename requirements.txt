@@ -1,0 +1,12 @@
+# PyTorch avec CUDA : a installer d'abord (voir README)
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+numpy
+pillow
+pyyaml
+tqdm
+tensorboard
+matplotlib
+gradio
+imageio
+imageio-ffmpeg
+jupyter
